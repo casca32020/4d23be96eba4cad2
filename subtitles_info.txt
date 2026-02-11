@@ -1,0 +1,42 @@
+# Subtitles for [Toonworld4all] Cyberpunk Edgerunners S01E01 1080p HEVC 10bit NF WEB-DL Dual Audio DD5.1 MSub
+
+Language: eng
+Title: Subtitle 1
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/99efdc77869a124c84a2028c28b7d52a.ass
+Filename: a561febfefa8efed_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Subtitle 2
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/8a7790271faef1a5077813c5bfc558a7.ass
+Filename: 0b0c93745a4a2ed2_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: SDH
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/eee51058ff0b9c1724941660328f45a6.ass
+Filename: f66acaf8f946c4ab_eng_2.ass
+
+--------------------------------------------------------------------------------
+
+Language: jpn
+Title: Subtitle 4
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/f657f5c64c9370538cd163b11f1d57b2.ass
+Filename: 32d7ac4b2140cc64_jpn_3.ass
+
+--------------------------------------------------------------------------------
+
+Language: jpn
+Title: SDH
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/603e76dfa01cd1cdee98374c4ff12326.ass
+Filename: 50ce950fcb13cdf5_jpn_4.ass
+
+--------------------------------------------------------------------------------
+

@@ -1,0 +1,433 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.76,0:00:11.81,Default,,0,0,0,,[static buzzing]
+Dialogue: 0,0:00:13.56,0:00:17.69,Default,,0,0,0,,[upbeat music]
+Dialogue: 0,0:00:40.05,0:00:42.76,Default,,0,0,0,,[man 1] {\i1}Man, thought you'd be{\i0}\N{\i1}off the clock by five,{\i0}
+Dialogue: 0,0:00:42.84,0:00:45.72,Default,,0,0,0,,{\i1}they keep you on call. Shitluck.{\i0}
+Dialogue: 0,0:00:46.30,0:00:48.05,Default,,0,0,0,,[man 2] {\i1}Cap said I could leave{\i0}\N{\i1}my gun and badge{\i0}
+Dialogue: 0,0:00:48.14,0:00:50.06,Default,,0,0,0,,{\i1}if I went home to listen to my old lady{\i0}
+Dialogue: 0,0:00:50.14,0:00:55.10,Default,,0,0,0,,{\i1}go on and on about her online shopping{\i0}\N{\i1}or whatever the hell she did all day.{\i0}
+Dialogue: 0,0:00:55.19,0:00:57.98,Default,,0,0,0,,[man 1] {\i1}That’s what you get{\i0}\N{\i1}for choosing the life of a public servant.{\i0}
+Dialogue: 0,0:00:58.06,0:01:00.44,Default,,0,0,0,,[man 2] {\i1}It just had to fucking rain.{\i0}
+Dialogue: 0,0:01:00.52,0:01:03.11,Default,,0,0,0,,Hmm? What the hell you doin'? Back it up.
+Dialogue: 0,0:01:03.19,0:01:04.27,Default,,0,0,0,,Looking to get shot?
+Dialogue: 0,0:01:04.36,0:01:05.24,Default,,0,0,0,,[gasps, shouts]
+Dialogue: 0,0:01:06.99,0:01:09.66,Default,,0,0,0,,[music ends]
+Dialogue: 0,0:01:12.37,0:01:13.66,Default,,0,0,0,,[man grunts]
+Dialogue: 0,0:01:19.79,0:01:23.46,Default,,0,0,0,,[guns firing]
+Dialogue: 0,0:01:27.93,0:01:29.14,Default,,0,0,0,,[grunting and groaning]
+Dialogue: 0,0:01:30.89,0:01:33.18,Default,,0,0,0,,-[shouts]\N-Got us a cyber psycho!
+Dialogue: 0,0:01:33.85,0:01:35.69,Default,,0,0,0,,Raise MaxTac now!
+Dialogue: 0,0:01:36.60,0:01:37.43,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:01:48.45,0:01:50.83,Default,,0,0,0,,[shouting]
+Dialogue: 0,0:01:59.67,0:02:00.80,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:02:31.20,0:02:32.87,Default,,0,0,0,,We need to fry the system fast.
+Dialogue: 0,0:02:32.95,0:02:35.12,Default,,0,0,0,,Freak's supporting military-grade ICE!
+Dialogue: 0,0:02:35.20,0:02:37.83,Default,,0,0,0,,Meaning that our tech isn't? Get to it!
+Dialogue: 0,0:02:44.67,0:02:49.47,Default,,0,0,0,,[upbeat music]
+Dialogue: 0,0:03:13.49,0:03:16.37,Default,,0,0,0,,[shouting]
+Dialogue: 0,0:03:16.45,0:03:20.83,Default,,0,0,0,,-[laid-back music]\N-[groaning, gasps]
+Dialogue: 0,0:03:20.91,0:03:22.29,Default,,0,0,0,,[Ripperdoc] {\i1}So, what do you think?{\i0}
+Dialogue: 0,0:03:22.92,0:03:25.30,Default,,0,0,0,,{\i1}Still warm, that. Couple hours old.{\i0}
+Dialogue: 0,0:03:25.38,0:03:27.51,Default,,0,0,0,,{\i1}Lifted from the edgerunner{\i0}\N{\i1}who scrolled it.{\i0}
+Dialogue: 0,0:03:27.59,0:03:29.26,Default,,0,0,0,,{\i1}Straight off the street.{\i0}
+Dialogue: 0,0:03:29.34,0:03:30.76,Default,,0,0,0,,So, what!
+Dialogue: 0,0:03:30.84,0:03:34.14,Default,,0,0,0,,Doc, hey, you gotta tell me\Nwho keeps feeding you these nuggets.
+Dialogue: 0,0:03:34.22,0:03:35.60,Default,,0,0,0,,{\i1}Kurosaki. Who else?{\i0}
+Dialogue: 0,0:03:35.68,0:03:38.77,Default,,0,0,0,,{\i1}Ain't no other editor who churns out{\i0}\N{\i1}BDs that sweet and preem.{\i0}
+Dialogue: 0,0:03:38.85,0:03:41.10,Default,,0,0,0,,{\i1}Won't pull nothin' like that{\i0}\N{\i1}off the shelf, neither.{\i0}
+Dialogue: 0,0:03:41.18,0:03:44.27,Default,,0,0,0,,No shit. Brain's still buzzing.\NGonna be sick.
+Dialogue: 0,0:03:44.35,0:03:46.35,Default,,0,0,0,,{\i1}Slow, deep breaths, choom.{\i0}
+Dialogue: 0,0:03:46.44,0:03:49.11,Default,,0,0,0,,{\i1}Just left the head{\i0}\N{\i1}of a skezzed-out chrome junkie.{\i0}
+Dialogue: 0,0:03:49.19,0:03:51.11,Default,,0,0,0,,{\i1}Cyberpsychosis ain't no joke.{\i0}
+Dialogue: 0,0:03:51.19,0:03:54.32,Default,,0,0,0,,{\i1}Anyway, either hurt or don't,{\i0}\N{\i1}got more chips for you to slot.{\i0}
+Dialogue: 0,0:03:54.41,0:03:55.79,Default,,0,0,0,,Really? What?
+Dialogue: 0,0:03:55.87,0:03:58.04,Default,,0,0,0,,{\i1}Something special.{\i0}
+Dialogue: 0,0:03:58.12,0:03:59.21,Default,,0,0,0,,[buzzing]
+Dialogue: 0,0:03:59.29,0:04:01.79,Default,,0,0,0,,-[David] Huh? Cut the shit, man!\N-[erotic moaning]
+Dialogue: 0,0:04:01.87,0:04:03.46,Default,,0,0,0,,[buzzing]
+Dialogue: 0,0:04:03.54,0:04:07.34,Default,,0,0,0,,[machine whirring]
+Dialogue: 0,0:04:08.17,0:04:11.09,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:04:12.05,0:04:15.47,Default,,0,0,0,,-[machine beeping]\N-Huh?
+Dialogue: 0,0:04:15.55,0:04:18.39,Default,,0,0,0,,[automated voice] {\i1}Cycle suspended{\i0}\N{\i1}due to insufficient funds.{\i0}
+Dialogue: 0,0:04:18.47,0:04:21.47,Default,,0,0,0,,-Geez, not again.\N-{\i1}Cycle suspended due to in--{\i0}
+Dialogue: 0,0:04:21.56,0:04:23.81,Default,,0,0,0,,[reporter] {\i1}It was a tragic scene{\i0}\N{\i1}in Westbrook today{\i0}
+Dialogue: 0,0:04:23.89,0:04:24.98,Default,,0,0,0,,{\i1}when a corporate convoy{\i0}
+Dialogue: 0,0:04:25.06,0:04:27.85,Default,,0,0,0,,{\i1}-was ambushed by 6th Street…{\i0}\N-[sighs] God, Mom.
+Dialogue: 0,0:04:27.94,0:04:30.19,Default,,0,0,0,,[both gasp and sigh]
+Dialogue: 0,0:04:30.28,0:04:31.24,Default,,0,0,0,,Morning, Miho.
+Dialogue: 0,0:04:31.32,0:04:33.07,Default,,0,0,0,,If you keep sleeping on the couch,
+Dialogue: 0,0:04:33.15,0:04:35.03,Default,,0,0,0,,gonna get early onset arthritis.
+Dialogue: 0,0:04:35.11,0:04:37.86,Default,,0,0,0,,I know. Just dead\Nafter my night shift, is all.
+Dialogue: 0,0:04:37.95,0:04:41.25,Default,,0,0,0,,[David] You and the washing machine both.\NForget to re-up it?
+Dialogue: 0,0:04:41.33,0:04:42.87,Default,,0,0,0,,[mom stammers] Yeah.
+Dialogue: 0,0:04:42.95,0:04:44.83,Default,,0,0,0,,I'll take care of it later, 'kay?
+Dialogue: 0,0:04:44.91,0:04:48.12,Default,,0,0,0,,Oh, money, right.\NYou mentioned a reef update for class.
+Dialogue: 0,0:04:48.21,0:04:50.09,Default,,0,0,0,,That happen yet?\NWhen did you say you need it?
+Dialogue: 0,0:04:50.17,0:04:54.01,Default,,0,0,0,,No, no. It's fine. Got Doc to handle it.
+Dialogue: 0,0:04:54.84,0:04:58.14,Default,,0,0,0,,-What do you mean "handle it"?\N-I'm good. All set.
+Dialogue: 0,0:04:58.22,0:05:00.31,Default,,0,0,0,,[mom] Don't go cutting corners, D.
+Dialogue: 0,0:05:00.39,0:05:04.39,Default,,0,0,0,,Already cashed my paycheck.\NYou'll get it updated right. Hear me?
+Dialogue: 0,0:05:04.48,0:05:07.32,Default,,0,0,0,,Mom, seriously!\NJust feed the washer, alright?
+Dialogue: 0,0:05:07.40,0:05:09.78,Default,,0,0,0,,[mom] I forgot this time. I told you.
+Dialogue: 0,0:05:10.65,0:05:12.49,Default,,0,0,0,,Promise me you'll buy the update.
+Dialogue: 0,0:05:12.57,0:05:14.41,Default,,0,0,0,,Okay, okay.
+Dialogue: 0,0:05:14.49,0:05:17.33,Default,,0,0,0,,And you're really going to school\Ndressed like that?
+Dialogue: 0,0:05:17.41,0:05:18.58,Default,,0,0,0,,-Uniform’s soaked.\N-[sighs]
+Dialogue: 0,0:05:18.66,0:05:20.08,Default,,0,0,0,,-[reporter] {\i1}A military-grade implant…{\i0}\N-[gasps]
+Dialogue: 0,0:05:20.16,0:05:21.41,Default,,0,0,0,,-{\i1}…was found missing from the body{\i0}\N-Hmm?
+Dialogue: 0,0:05:21.49,0:05:24.41,Default,,0,0,0,,{\i1}of Lt. Col. James Norris,{\i0}\N{\i1}shot dead by MaxTac…{\i0}
+Dialogue: 0,0:05:24.50,0:05:27.80,Default,,0,0,0,,Mom, you're on TV! Nova!
+Dialogue: 0,0:05:27.87,0:05:30.66,Default,,0,0,0,,-Not Nova, David. A bloodbath.\N-[TV pings off]
+Dialogue: 0,0:05:30.75,0:05:34.00,Default,,0,0,0,,-Go on. Off to school.\N-[gasps] Bye.
+Dialogue: 0,0:05:34.09,0:05:35.63,Default,,0,0,0,,Love you, Miho.
+Dialogue: 0,0:05:36.13,0:05:39.18,Default,,0,0,0,,[phone ringing]
+Dialogue: 0,0:05:40.72,0:05:43.43,Default,,0,0,0,,{\i1}Maine? It's Gloria.{\i0}
+Dialogue: 0,0:05:45.22,0:05:48.14,Default,,0,0,0,,["Who's Ready for Tomorrow" playing]
+Dialogue: 0,0:05:50.73,0:05:54.03,Default,,0,0,0,,Hmm…
+Dialogue: 0,0:05:58.86,0:06:00.53,Default,,0,0,0,,♪ {\i1}I ain't your average sicko{\i0} ♪
+Dialogue: 0,0:06:00.62,0:06:02.29,Default,,0,0,0,,♪ {\i1}I'm dead, just like disco{\i0} ♪
+Dialogue: 0,0:06:02.37,0:06:05.75,Default,,0,0,0,,♪ {\i1}My bank account{\i0}\N{\i1}Is zero-zero-zero, oh no{\i0} ♪
+Dialogue: 0,0:06:05.83,0:06:07.87,Default,,0,0,0,,♪ {\i1}I think I need a hero{\i0} ♪
+Dialogue: 0,0:06:07.96,0:06:09.46,Default,,0,0,0,,♪ {\i1}I don't have no ego{\i0} ♪
+Dialogue: 0,0:06:09.54,0:06:11.63,Default,,0,0,0,,♪ {\i1}'Cause I'm spinnin' out now{\i0} ♪
+Dialogue: 0,0:06:11.71,0:06:14.38,Default,,0,0,0,,-[man crying]\N-[kid shouting]
+Dialogue: 0,0:06:14.96,0:06:17.76,Default,,0,0,0,,[panicked moaning]
+Dialogue: 0,0:06:17.84,0:06:19.63,Default,,0,0,0,,[retching]
+Dialogue: 0,0:06:19.72,0:06:23.14,Default,,0,0,0,,♪ {\i1}And now I'm getting older{\i0}\N{\i1}My heart is growing colder{\i0} ♪
+Dialogue: 0,0:06:23.22,0:06:25.97,Default,,0,0,0,,♪ {\i1}Oh, that's fine{\i0} ♪
+Dialogue: 0,0:06:31.02,0:06:34.27,Default,,0,0,0,,[automated voice] {\i1}Trauma Team.{\i0}\N{\i1}Clear a path immediately.{\i0}
+Dialogue: 0,0:06:34.86,0:06:38.11,Default,,0,0,0,,{\i1}Emergency evac underway. Emergency evac.{\i0}
+Dialogue: 0,0:06:38.19,0:06:40.86,Default,,0,0,0,,{\i1}All AVs, vacate the airway.{\i0}
+Dialogue: 0,0:06:40.95,0:06:45.29,Default,,0,0,0,,{\i1}Trauma Team. Clear a path immediately.{\i0}\N{\i1}Trauma Team. Clear a path.{\i0}
+Dialogue: 0,0:06:45.37,0:06:46.54,Default,,0,0,0,,{\i1}Don't walk.{\i0}
+Dialogue: 0,0:06:48.20,0:06:49.28,Default,,0,0,0,,{\i1}Don't walk.{\i0}
+Dialogue: 0,0:06:50.96,0:06:55.05,Default,,0,0,0,,-{\i1}Walk. Walk. Walk.{\i0}\N-[rapid beeping]
+Dialogue: 0,0:06:55.13,0:06:57.55,Default,,0,0,0,,{\i1}Walk. Walk.{\i0}
+Dialogue: 0,0:07:01.38,0:07:04.68,Default,,0,0,0,,♪ {\i1}And now I'm getting older{\i0}\N{\i1}My heart is growing colder{\i0} ♪
+Dialogue: 0,0:07:04.76,0:07:07.68,Default,,0,0,0,,♪ {\i1}Oh, that's fine{\i0} ♪
+Dialogue: 0,0:07:08.47,0:07:14.18,Default,,0,0,0,,♪ {\i1}I was a teenage outlaw{\i0}\N{\i1}With no worries on my mind{\i0} ♪
+Dialogue: 0,0:07:15.36,0:07:18.57,Default,,0,0,0,,♪ {\i1}And now I'm getting older{\i0}\N{\i1}My heart is growing colder{\i0} ♪
+Dialogue: 0,0:07:18.65,0:07:20.44,Default,,0,0,0,,♪ {\i1}Oh, that's fine{\i0} ♪
+Dialogue: 0,0:07:22.66,0:07:24.04,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:07:28.70,0:07:32.08,Default,,0,0,0,,♪ {\i1}You say it's over{\i0} ♪
+Dialogue: 0,0:07:32.17,0:07:35.13,Default,,0,0,0,,[gasping] Huh?
+Dialogue: 0,0:07:36.09,0:07:38.26,Default,,0,0,0,,[sighs, scoffs]
+Dialogue: 0,0:07:41.76,0:07:43.85,Default,,0,0,0,,[upbeat music]
+Dialogue: 0,0:07:58.98,0:07:59.81,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:08:00.86,0:08:02.78,Default,,0,0,0,,Good morning to you, class.
+Dialogue: 0,0:08:02.86,0:08:05.78,Default,,0,0,0,,Today's attendance. Zero absences.
+Dialogue: 0,0:08:05.87,0:08:07.46,Default,,0,0,0,,Martinez, David.
+Dialogue: 0,0:08:07.53,0:08:10.12,Default,,0,0,0,,You are not in compliance\Nwith the Academy's dress code.
+Dialogue: 0,0:08:10.20,0:08:12.12,Default,,0,0,0,,Yeah. Real sorry about that.
+Dialogue: 0,0:08:12.21,0:08:14.30,Default,,0,0,0,,Afraid my uniform's still\Nat the cleaner's.
+Dialogue: 0,0:08:14.37,0:08:16.33,Default,,0,0,0,,-[grunts]\N-[lecturer] Do you have a spare uniform?
+Dialogue: 0,0:08:16.42,0:08:17.88,Default,,0,0,0,,Yeah. Spare's there too.
+Dialogue: 0,0:08:17.96,0:08:21.96,Default,,0,0,0,,[lecturer] Understood. Please submit\Na Uniform Exception form after class.
+Dialogue: 0,0:08:22.05,0:08:24.30,Default,,0,0,0,,-[hiss]\N-Now, let us begin today's lesson.
+Dialogue: 0,0:08:24.38,0:08:27.84,Default,,0,0,0,,-You will observe…\N-[Katsuo] {\i1}Gutter rat. Rat off the street.{\i0}
+Dialogue: 0,0:08:27.93,0:08:30.43,Default,,0,0,0,,{\i1}Me? Nah. Wouldn't show my face.{\i0}
+Dialogue: 0,0:08:30.52,0:08:34.11,Default,,0,0,0,,[David] {\i1}Cray-crazy, I know,{\i0}\N{\i1}but some of us here to learn to learn.{\i0}
+Dialogue: 0,0:08:34.19,0:08:35.98,Default,,0,0,0,,[Katsuo] {\i1}With that fossiltech?{\i0}
+Dialogue: 0,0:08:36.06,0:08:38.56,Default,,0,0,0,,{\i1}Updates, man. Bet it's not compatible.{\i0}
+Dialogue: 0,0:08:38.65,0:08:40.57,Default,,0,0,0,,[David] {\i1}I made it compatible.{\i0}
+Dialogue: 0,0:08:40.65,0:08:42.49,Default,,0,0,0,,[Katsuo] {\i1}Huh? How?{\i0}
+Dialogue: 0,0:08:42.57,0:08:44.07,Default,,0,0,0,,[David] {\i1}How I had to.{\i0}
+Dialogue: 0,0:08:44.15,0:08:45.78,Default,,0,0,0,,[Katsuo] {\i1}Life's gotta be gotta be shit{\i0}
+Dialogue: 0,0:08:45.86,0:08:48.32,Default,,0,0,0,,{\i1}when a two-bit wreath{\i0}\N{\i1}costs your life savings.{\i0}
+Dialogue: 0,0:08:48.41,0:08:49.25,Default,,0,0,0,,[lecturer] At this time,
+Dialogue: 0,0:08:49.33,0:08:52.75,Default,,0,0,0,,I ask all students\Nto log into the Green Room for meditation.
+Dialogue: 0,0:08:52.83,0:08:54.33,Default,,0,0,0,,Countin’ on ya, Doc.
+Dialogue: 0,0:08:54.41,0:08:56.29,Default,,0,0,0,,[magical buzz]
+Dialogue: 0,0:08:56.37,0:08:59.08,Default,,0,0,0,,[static buzzing]
+Dialogue: 0,0:08:59.17,0:09:00.59,Default,,0,0,0,,-[man] {\i1}Seriously?{\i0}\N-[girl] What?
+Dialogue: 0,0:09:00.67,0:09:02.38,Default,,0,0,0,,-[man] {\i1}Martinez again!{\i0}\N-[indistinct chattering]
+Dialogue: 0,0:09:02.46,0:09:05.84,Default,,0,0,0,,-[indistinct chattering]\N-[man] {\i1}Not again!{\i0}
+Dialogue: 0,0:09:05.93,0:09:08.77,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:09:08.84,0:09:11.93,Default,,0,0,0,,[Gloria] I’m so sorry\Nfor the inconvenience my son has caused.
+Dialogue: 0,0:09:12.01,0:09:15.31,Default,,0,0,0,,[principal] I wouldn't call this\Na matter of money, Mrs. Martinez.
+Dialogue: 0,0:09:15.39,0:09:19.44,Default,,0,0,0,,Although I must say it was quite\Nan expense for us to restore the system.
+Dialogue: 0,0:09:19.52,0:09:22.23,Default,,0,0,0,,[Gloria] Of course,\Nand I will pay for the repairs.
+Dialogue: 0,0:09:22.32,0:09:23.15,Default,,0,0,0,,Hmm?
+Dialogue: 0,0:09:23.23,0:09:26.86,Default,,0,0,0,,As I understand it,\NMr. Martinez modified his headset
+Dialogue: 0,0:09:26.95,0:09:30.91,Default,,0,0,0,,with backalley software\Nto avoid paying for the licensed update.
+Dialogue: 0,0:09:30.99,0:09:34.74,Default,,0,0,0,,This is not behavior befitting a pupil\Nfrom a financially stable home.
+Dialogue: 0,0:09:34.83,0:09:37.87,Default,,0,0,0,,[Gloria] It's not a problem, really.\NWe can afford it.
+Dialogue: 0,0:09:37.96,0:09:39.13,Default,,0,0,0,,[principal] Be that as it may,
+Dialogue: 0,0:09:39.21,0:09:41.96,Default,,0,0,0,,I see an opportunity here\Nto improve David's situation.
+Dialogue: 0,0:09:42.04,0:09:43.13,Default,,0,0,0,,[Gloria] Meaning what, exactly?
+Dialogue: 0,0:09:43.21,0:09:46.09,Default,,0,0,0,,David is not a good fit\Nwith his classmates.
+Dialogue: 0,0:09:46.17,0:09:47.01,Default,,0,0,0,,[groans]
+Dialogue: 0,0:09:47.09,0:09:49.51,Default,,0,0,0,,He could benefit\Nfrom a change in environment.
+Dialogue: 0,0:09:49.59,0:09:52.72,Default,,0,0,0,,No! Wait, please.\NI mean, he has to stay here.
+Dialogue: 0,0:09:52.81,0:09:56.27,Default,,0,0,0,,He deserves this education as much\Nas every other child in this school.
+Dialogue: 0,0:09:56.35,0:09:59.10,Default,,0,0,0,,What happened?\NDidn't I tell you to get the upgrade?
+Dialogue: 0,0:09:59.19,0:10:02.32,Default,,0,0,0,,Yeah. Doc's damn fault.\NGave me a faulty port drive.
+Dialogue: 0,0:10:02.40,0:10:04.90,Default,,0,0,0,,[Gloria] You tried to get around\Nthe system, didn't you?
+Dialogue: 0,0:10:04.98,0:10:07.32,Default,,0,0,0,,Now, it'll cost us ten times more.
+Dialogue: 0,0:10:07.40,0:10:08.74,Default,,0,0,0,,[David] Sorry.
+Dialogue: 0,0:10:08.82,0:10:10.36,Default,,0,0,0,,[Gloria] If it's something\Nyou gotta apologize for,
+Dialogue: 0,0:10:10.45,0:10:12.45,Default,,0,0,0,,maybe don't do it in the first place, hey?
+Dialogue: 0,0:10:12.53,0:10:14.95,Default,,0,0,0,,[David] You said you didn't have\Nthe eddies when I asked, so…
+Dialogue: 0,0:10:15.04,0:10:16.79,Default,,0,0,0,,[Gloria] I was waiting for payday!
+Dialogue: 0,0:10:16.87,0:10:19.96,Default,,0,0,0,,You know we don't got that kind of cash\Njust lying around.
+Dialogue: 0,0:10:20.04,0:10:23.00,Default,,0,0,0,,Can't you sit still a minute? [sighs]
+Dialogue: 0,0:10:25.30,0:10:28.05,Default,,0,0,0,,[David] You know,\NI've been thinkin’ lately.
+Dialogue: 0,0:10:28.13,0:10:29.55,Default,,0,0,0,,[Gloria] About what?
+Dialogue: 0,0:10:29.63,0:10:33.18,Default,,0,0,0,,[David] Maybe I drop out.\NFind some work or whatever.
+Dialogue: 0,0:10:33.26,0:10:34.85,Default,,0,0,0,,[Gloria] Do you hear yourself?
+Dialogue: 0,0:10:34.93,0:10:37.89,Default,,0,0,0,,[David] C'mon, seriously.\NYou know we can't afford those repairs.
+Dialogue: 0,0:10:38.98,0:10:43.69,Default,,0,0,0,,Plus, you got no idea just how bad\NI stand out compared to all of them.
+Dialogue: 0,0:10:43.77,0:10:47.36,Default,,0,0,0,,Anyone sides a true blue corpo\Ngets shit on.
+Dialogue: 0,0:10:47.44,0:10:49.36,Default,,0,0,0,,Even if I do graduate,\Nthey'll never accept me.
+Dialogue: 0,0:10:49.45,0:10:51.99,Default,,0,0,0,,No kid from Santo will ever be a suit.
+Dialogue: 0,0:10:52.07,0:10:53.99,Default,,0,0,0,,I don't wanna be one anyway.
+Dialogue: 0,0:10:57.66,0:10:58.79,Default,,0,0,0,,So, you tell me.
+Dialogue: 0,0:10:58.87,0:11:01.41,Default,,0,0,0,,What have I been busting\Nmy ass for then, huh?
+Dialogue: 0,0:11:02.08,0:11:05.46,Default,,0,0,0,,Everything I do, I do for you, D.
+Dialogue: 0,0:11:05.54,0:11:06.83,Default,,0,0,0,,Don't you see that?
+Dialogue: 0,0:11:06.92,0:11:11.05,Default,,0,0,0,,[sighs] You're breaking my heart, Miho.
+Dialogue: 0,0:11:11.13,0:11:12.13,Default,,0,0,0,,Wait. What?
+Dialogue: 0,0:11:12.22,0:11:16.81,Default,,0,0,0,,My sweet baby boy. So smart, so talented.
+Dialogue: 0,0:11:16.89,0:11:18.14,Default,,0,0,0,,You're everything to me.
+Dialogue: 0,0:11:18.22,0:11:22.06,Default,,0,0,0,,I want to give you a fighting chance\Nin this city and a good education.
+Dialogue: 0,0:11:22.14,0:11:26.94,Default,,0,0,0,,It's why I put in all of those hours.\NWhy I'm never home.
+Dialogue: 0,0:11:29.07,0:11:30.61,Default,,0,0,0,,[David] Uh, I'm sorry.
+Dialogue: 0,0:11:31.24,0:11:35.04,Default,,0,0,0,,Shouldn't have brought it up.\NDon't cry, Mom.
+Dialogue: 0,0:11:35.12,0:11:37.75,Default,,0,0,0,,[Gloria] Think I don't know\Nhow they treat you?
+Dialogue: 0,0:11:37.83,0:11:39.75,Default,,0,0,0,,Think I don't get treated the same way?
+Dialogue: 0,0:11:41.04,0:11:43.58,Default,,0,0,0,,But that's why you gotta prove them wrong.
+Dialogue: 0,0:11:43.67,0:11:45.92,Default,,0,0,0,,You have to work hard\Nand rise through the ranks.
+Dialogue: 0,0:11:46.00,0:11:50.05,Default,,0,0,0,,My son at Arasaka Tower top floor!\NI can just see it.
+Dialogue: 0,0:11:50.13,0:11:52.59,Default,,0,0,0,,You've got this, D. You're my son.
+Dialogue: 0,0:11:53.18,0:11:54.89,Default,,0,0,0,,Yeah, well, easier said than done.
+Dialogue: 0,0:11:55.47,0:11:57.39,Default,,0,0,0,,-Huh?\N-[Gloria shouts]
+Dialogue: 0,0:12:00.10,0:12:02.85,Default,,0,0,0,,-[David groans]\N-[man 1] Fuck 'em up!
+Dialogue: 0,0:12:02.94,0:12:05.32,Default,,0,0,0,,-[David groans]\N-[Gloria shrieks]
+Dialogue: 0,0:12:05.40,0:12:08.65,Default,,0,0,0,,-Don't let 'em get away!\N-Suit's limo's titanium plated!
+Dialogue: 0,0:12:08.73,0:12:11.19,Default,,0,0,0,,[man 1] The hunt's on, my beastbros!
+Dialogue: 0,0:12:11.28,0:12:12.61,Default,,0,0,0,,-[man 1 laughing]\N-[man 2 shouts]
+Dialogue: 0,0:12:23.04,0:12:24.58,Default,,0,0,0,,No one fucks with the Animals!
+Dialogue: 0,0:12:24.67,0:12:27.21,Default,,0,0,0,,-[man] Suckers…\N-Mom! Brake! Brake hard!
+Dialogue: 0,0:12:27.29,0:12:28.79,Default,,0,0,0,,-[Gloria shrieks]\N-Watch out!
+Dialogue: 0,0:12:34.38,0:12:39.30,Default,,0,0,0,,-[static buzzing]\N-[David heaving]
+Dialogue: 0,0:12:40.10,0:12:42.60,Default,,0,0,0,,[stammers] Mom? Mom!
+Dialogue: 0,0:12:42.68,0:12:46.27,Default,,0,0,0,,-[fire blasting]\N-[David breathing heavily]
+Dialogue: 0,0:12:46.35,0:12:50.31,Default,,0,0,0,,[tense music]
+Dialogue: 0,0:12:50.40,0:12:53.40,Default,,0,0,0,,Is that the Trauma Team? Oh, thank Christ.
+Dialogue: 0,0:12:55.28,0:12:57.66,Default,,0,0,0,,-[beeping]\N-[man] He's not a client.
+Dialogue: 0,0:12:57.74,0:12:59.20,Default,,0,0,0,,[woman] Neither is she.
+Dialogue: 0,0:12:59.28,0:13:00.24,Default,,0,0,0,,Hey, wait!
+Dialogue: 0,0:13:00.33,0:13:03.92,Default,,0,0,0,,[man] Secure the policyholder.\NLeave them to the city meat wagons.
+Dialogue: 0,0:13:04.00,0:13:05.71,Default,,0,0,0,,-[woman] Copy that.\N-[David] What?
+Dialogue: 0,0:13:05.79,0:13:08.46,Default,,0,0,0,,What the hell? Hey! Where are you going?
+Dialogue: 0,0:13:09.42,0:13:10.71,Default,,0,0,0,,Shit!
+Dialogue: 0,0:13:10.79,0:13:12.71,Default,,0,0,0,,No way. Just gonna leave us here?
+Dialogue: 0,0:13:12.80,0:13:15.72,Default,,0,0,0,,Mom! Momma!
+Dialogue: 0,0:13:15.80,0:13:17.72,Default,,0,0,0,,Mom, wake up!
+Dialogue: 0,0:13:17.80,0:13:19.72,Default,,0,0,0,,Fucking piece of… [heaving]
+Dialogue: 0,0:13:19.80,0:13:24.26,Default,,0,0,0,,Mom! Dammit, get off me!
+Dialogue: 0,0:13:24.35,0:13:27.98,Default,,0,0,0,,Shit. Get the fuck off!\N[indistint] Dammit!
+Dialogue: 0,0:13:28.06,0:13:31.02,Default,,0,0,0,,[groans] Mom!
+Dialogue: 0,0:13:31.11,0:13:32.49,Default,,0,0,0,,[shouts] Fuck!
+Dialogue: 0,0:13:36.45,0:13:38.08,Default,,0,0,0,,[doctor] Surgery was a success.
+Dialogue: 0,0:13:38.16,0:13:41.21,Default,,0,0,0,,Your mother hasn't come to just yet,\Nbut she's stable.
+Dialogue: 0,0:13:41.28,0:13:43.41,Default,,0,0,0,,Need her to stay a few more nights.
+Dialogue: 0,0:13:43.49,0:13:45.78,Default,,0,0,0,,Oh. Then, is it okay if I see her?
+Dialogue: 0,0:13:45.87,0:13:49.54,Default,,0,0,0,,No can do, buddy.\NVisitation ain't part of your package.
+Dialogue: 0,0:13:49.63,0:13:51.05,Default,,0,0,0,,Oh. Right.
+Dialogue: 0,0:13:51.13,0:13:54.01,Default,,0,0,0,,Anyway, I should get started\Non the paperwork.
+Dialogue: 0,0:13:54.09,0:13:55.51,Default,,0,0,0,,Brought your mom's things.
+Dialogue: 0,0:13:55.59,0:13:58.47,Default,,0,0,0,,And don't forget to zip us those eds.\NGot three days.
+Dialogue: 0,0:13:58.55,0:14:00.05,Default,,0,0,0,,-Uh…\N-Yeah.
+Dialogue: 0,0:14:00.14,0:14:01.48,Default,,0,0,0,,[doctor] There's a reason everyone\Nin Night City
+Dialogue: 0,0:14:01.55,0:14:03.13,Default,,0,0,0,,-wants insurance.\N-[sighs]
+Dialogue: 0,0:14:03.22,0:14:04.22,Default,,0,0,0,,Stay safe now.
+Dialogue: 0,0:14:04.97,0:14:07.47,Default,,0,0,0,,[David] Yeah, hoop ship. Version back.
+Dialogue: 0,0:14:08.27,0:14:10.77,Default,,0,0,0,,Is that all? You low-balling me? Huh?
+Dialogue: 0,0:14:11.56,0:14:13.77,Default,,0,0,0,,Nah, forget it, choom.
+Dialogue: 0,0:14:14.44,0:14:16.36,Default,,0,0,0,,Dammit! Hmm?
+Dialogue: 0,0:14:16.44,0:14:18.86,Default,,0,0,0,,["Who's Ready for Tomorrow" playing]
+Dialogue: 0,0:14:18.95,0:14:20.62,Default,,0,0,0,,What the fuck?
+Dialogue: 0,0:14:20.70,0:14:22.03,Default,,0,0,0,,-[rumbling]\N-[heaving]
+Dialogue: 0,0:14:22.12,0:14:23.75,Default,,0,0,0,,♪ {\i1}I ain't your average sicko{\i0} ♪
+Dialogue: 0,0:14:23.83,0:14:25.50,Default,,0,0,0,,♪ {\i1}I'm dead, just like disco{\i0} ♪
+Dialogue: 0,0:14:25.58,0:14:28.04,Default,,0,0,0,,♪ {\i1}My bank account{\i0}\N{\i1}Is zero-zero-zero, oh no{\i0} ♪
+Dialogue: 0,0:14:28.12,0:14:30.00,Default,,0,0,0,,Another account. Christ.
+Dialogue: 0,0:14:30.08,0:14:33.54,Default,,0,0,0,,Just enough. She saved so much.\NNever knew.
+Dialogue: 0,0:14:34.25,0:14:36.54,Default,,0,0,0,,So, that, it settled the medical.
+Dialogue: 0,0:14:37.38,0:14:38.67,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:14:38.76,0:14:41.51,Default,,0,0,0,,Still gotta cover rent. Huh?
+Dialogue: 0,0:14:42.14,0:14:45.77,Default,,0,0,0,,Doc? Hey, you get the still I sent?\NListen.
+Dialogue: 0,0:14:45.85,0:14:50.02,Default,,0,0,0,,Don't think I'd forgotten I owe you a kick\Nin the nuts for that shoddy bootleg.
+Dialogue: 0,0:14:50.10,0:14:51.60,Default,,0,0,0,,But check this.
+Dialogue: 0,0:14:52.23,0:14:53.36,Default,,0,0,0,,Cyberware.
+Dialogue: 0,0:14:53.98,0:14:57.82,Default,,0,0,0,,Yeah, looks, uh, military, doesn't it?
+Dialogue: 0,0:14:57.90,0:14:59.53,Default,,0,0,0,,How do you think it would fetch
+Dialogue: 0,0:14:59.61,0:15:02.49,Default,,0,0,0,,if I was interested\Nand the price was right?
+Dialogue: 0,0:15:03.28,0:15:05.12,Default,,0,0,0,,Not selling. Just want an estimate.
+Dialogue: 0,0:15:08.08,0:15:10.92,Default,,0,0,0,,Nah, fuck that noise.\NNo way it's that cheap.
+Dialogue: 0,0:15:13.92,0:15:15.92,Default,,0,0,0,,[sighs] Oh, come on, choom.
+Dialogue: 0,0:15:18.01,0:15:20.05,Default,,0,0,0,,Whatev! Wasn't selling anyways.
+Dialogue: 0,0:15:20.13,0:15:23.88,Default,,0,0,0,,By the way. Don't expect me\Nto push your XBDs at school anymore!
+Dialogue: 0,0:15:25.68,0:15:28.43,Default,,0,0,0,,Any pinchin' hack had taken me for a gonk.
+Dialogue: 0,0:15:29.52,0:15:31.61,Default,,0,0,0,,A Sandevistan.
+Dialogue: 0,0:15:31.69,0:15:36.11,Default,,0,0,0,,No serial number and what?\NMilitary-grade, this thing, really?
+Dialogue: 0,0:15:36.19,0:15:39.15,Default,,0,0,0,,It definitely ain't legal. But whatev.
+Dialogue: 0,0:15:39.23,0:15:41.65,Default,,0,0,0,,Whoa! The hell are these specs?
+Dialogue: 0,0:15:44.70,0:15:47.12,Default,,0,0,0,,[upbeat music]
+Dialogue: 0,0:15:54.92,0:15:56.59,Default,,0,0,0,,Huh? Ah!
+Dialogue: 0,0:15:58.17,0:16:01.13,Default,,0,0,0,,-[all chuckling]\N-[clicks tongue, scoffs]
+Dialogue: 0,0:16:02.01,0:16:04.47,Default,,0,0,0,,[man] Little piece of advice, Martinez.
+Dialogue: 0,0:16:04.55,0:16:07.39,Default,,0,0,0,,-Learn to take a hint.\N-[David] About what?
+Dialogue: 0,0:16:07.47,0:16:10.31,Default,,0,0,0,,[man] Our class.\NYou're not welcome. Got it?
+Dialogue: 0,0:16:10.39,0:16:11.93,Default,,0,0,0,,[David] Huh? If this is about yesterday--
+Dialogue: 0,0:16:12.02,0:16:14.23,Default,,0,0,0,,-Who said anything about yesterday?\N-[David] What?
+Dialogue: 0,0:16:14.31,0:16:17.90,Default,,0,0,0,,You probably figure I give you a hard time\N'cause you're poor. Simply untrue.
+Dialogue: 0,0:16:17.98,0:16:19.98,Default,,0,0,0,,I'm rather charitably inclined.
+Dialogue: 0,0:16:20.07,0:16:22.49,Default,,0,0,0,,Not your fault you were born\Non the wrong side of society.
+Dialogue: 0,0:16:22.57,0:16:25.37,Default,,0,0,0,,[inhales] There's no rule\Nthat says a street kid
+Dialogue: 0,0:16:25.45,0:16:26.87,Default,,0,0,0,,-can't make it at the Academy,\N-[sighs]
+Dialogue: 0,0:16:26.95,0:16:28.62,Default,,0,0,0,,provided they pay their way.
+Dialogue: 0,0:16:28.70,0:16:31.45,Default,,0,0,0,,What cracks my chrome\Nis something else entirely.
+Dialogue: 0,0:16:31.54,0:16:32.87,Default,,0,0,0,,-Know what?\N-Look, choom.
+Dialogue: 0,0:16:32.96,0:16:35.30,Default,,0,0,0,,I haven't understood\Na single thing coming out of your mouth.
+Dialogue: 0,0:16:35.37,0:16:36.71,Default,,0,0,0,,-That right there!\N-Hmm…
+Dialogue: 0,0:16:36.79,0:16:39.46,Default,,0,0,0,,Time to get gone.\NJust drop out, why don't ya?
+Dialogue: 0,0:16:39.55,0:16:41.68,Default,,0,0,0,,-Huh?\N-You're a misfit, an anomaly.
+Dialogue: 0,0:16:41.76,0:16:44.97,Default,,0,0,0,,Human but trash, and there's nothing\Nthat can change that.
+Dialogue: 0,0:16:45.05,0:16:48.35,Default,,0,0,0,,Rot in you runs as deep\Nas your bones, Martinez.
+Dialogue: 0,0:16:48.43,0:16:51.85,Default,,0,0,0,,Best you can do\Nis not spread it to the rest of us.
+Dialogue: 0,0:16:51.93,0:16:53.47,Default,,0,0,0,,Did I just short-circ?
+Dialogue: 0,0:16:53.56,0:16:56.44,Default,,0,0,0,,Said you didn't care\Nas long as I paid tuition.
+Dialogue: 0,0:16:56.52,0:16:58.94,Default,,0,0,0,,I heard your mommy came in\Nto see the principal,
+Dialogue: 0,0:16:59.02,0:17:01.23,Default,,0,0,0,,-[inhales]\N-ask forgiveness for your little stunt.
+Dialogue: 0,0:17:01.32,0:17:02.53,Default,,0,0,0,,Caused quite a scene,
+Dialogue: 0,0:17:02.61,0:17:05.57,Default,,0,0,0,,crying for her baby boy,\Nbegging for him not to get expelled.
+Dialogue: 0,0:17:05.65,0:17:06.86,Default,,0,0,0,,So shameless.
+Dialogue: 0,0:17:06.95,0:17:09.66,Default,,0,0,0,,You know, since we're chatting,\NI've just always wondered.
+Dialogue: 0,0:17:09.74,0:17:13.12,Default,,0,0,0,,How could she afford to send you\Nto Arasaka Academy anyway?
+Dialogue: 0,0:17:13.20,0:17:16.12,Default,,0,0,0,,-[heavy breathing]\N-Care to explain, Martinez?
+Dialogue: 0,0:17:16.71,0:17:20.38,Default,,0,0,0,,Go on. Tell us.\NHow does Mommy pay your way?
+Dialogue: 0,0:17:20.46,0:17:22.75,Default,,0,0,0,,What's any Night City bottomfeeder
+Dialogue: 0,0:17:22.84,0:17:24.88,Default,,0,0,0,,do to make a quick eurobuck, huh?
+Dialogue: 0,0:17:24.97,0:17:28.52,Default,,0,0,0,,Oh! A couple of pretty\Nsalacious things come to mind.
+Dialogue: 0,0:17:28.59,0:17:29.63,Default,,0,0,0,,[David] Tired of this shit.
+Dialogue: 0,0:17:29.72,0:17:32.64,Default,,0,0,0,,-Hold on, choom. Who said we were done?\N-Fuck off!
+Dialogue: 0,0:17:33.22,0:17:34.31,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:17:35.35,0:17:37.06,Default,,0,0,0,,-[scoffs]\N-[gasps]
+Dialogue: 0,0:17:37.14,0:17:38.68,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:38.77,0:17:40.56,Default,,0,0,0,,-[groans]\N-[chuckles]
+Dialogue: 0,0:17:41.94,0:17:45.28,Default,,0,0,0,,[mocking] Huh? Oh? What?
+Dialogue: 0,0:17:45.36,0:17:48.61,Default,,0,0,0,,Huh? Ha! [silly sounds]
+Dialogue: 0,0:17:48.70,0:17:49.99,Default,,0,0,0,,[groans]
+Dialogue: 0,0:17:51.33,0:17:53.00,Default,,0,0,0,,[straining]
+Dialogue: 0,0:17:53.08,0:17:56.50,Default,,0,0,0,,Got anything slotted?\NAnime freeware maybe?
+Dialogue: 0,0:17:56.58,0:18:01.50,Default,,0,0,0,,-[straining]\N-Hmm? Hmm. Aww!
+Dialogue: 0,0:18:02.92,0:18:03.75,Default,,0,0,0,,[groans]
+Dialogue: 0,0:18:04.38,0:18:07.47,Default,,0,0,0,,-[gasps]\N-[silly fighting sounds]
+Dialogue: 0,0:18:11.22,0:18:12.55,Default,,0,0,0,,-[grunts]\N-[fighting sounds]
+Dialogue: 0,0:18:14.81,0:18:16.73,Default,,0,0,0,,[grunting and groaning]
+Dialogue: 0,0:18:16.81,0:18:19.69,Default,,0,0,0,,[fighting sounds]
+Dialogue: 0,0:18:19.77,0:18:21.65,Default,,0,0,0,,[David shouts]
+Dialogue: 0,0:18:21.73,0:18:23.07,Default,,0,0,0,,[David] I knew it.
+Dialogue: 0,0:18:23.15,0:18:28.03,Default,,0,0,0,,Nothing like the Strongarms 400 to bring\Nout the best in your kung-fu chipware.
+Dialogue: 0,0:18:28.11,0:18:30.40,Default,,0,0,0,,Organic knuckles? Seriously?
+Dialogue: 0,0:18:30.49,0:18:34.04,Default,,0,0,0,,Wanna try me again?\NI suggest you pack some serious chrome.
+Dialogue: 0,0:18:34.12,0:18:35.96,Default,,0,0,0,,-Or just drop out.\N-[whimpering]
+Dialogue: 0,0:18:36.04,0:18:38.54,Default,,0,0,0,,You know what I'd prefer.
+Dialogue: 0,0:18:38.62,0:18:43.88,Default,,0,0,0,,-[somber music]\N-[pained breathing]
+Dialogue: 0,0:18:43.96,0:18:46.59,Default,,0,0,0,,-[phone beeps]\N-[doctor] {\i1}Mr. Martinez?{\i0}
+Dialogue: 0,0:18:47.42,0:18:51.17,Default,,0,0,0,,{\i1}I'm calling in regards{\i0}\N{\i1}to Gloria Martinez's condition.{\i0}
+Dialogue: 0,0:18:51.84,0:18:54.22,Default,,0,0,0,,-Huh?\N-She was stable this morning,
+Dialogue: 0,0:18:54.30,0:18:57.68,Default,,0,0,0,,but then her vitals began to nosedive\Nreally out of nowhere.
+Dialogue: 0,0:18:57.77,0:19:02.57,Default,,0,0,0,,But you said the surgery was successful.
+Dialogue: 0,0:19:02.65,0:19:05.99,Default,,0,0,0,,True. But only so much\Nwe can do on the discount package.
+Dialogue: 0,0:19:06.07,0:19:09.16,Default,,0,0,0,,Worn down as she was,\NI doubt she'd had lasted much longer.
+Dialogue: 0,0:19:09.24,0:19:11.20,Default,,0,0,0,,-Overworked, seemed to me.\N-[gasping]
+Dialogue: 0,0:19:11.28,0:19:14.45,Default,,0,0,0,,Anyway, I'm supposed to tell you\Nwe offer some burial options.
+Dialogue: 0,0:19:14.53,0:19:17.83,Default,,0,0,0,,People in Night City\Nwant corpo gigs for a reason, kid.
+Dialogue: 0,0:19:18.62,0:19:21.83,Default,,0,0,0,,[automated voice] {\i1}Greetings, valued{\i0}\N{\i1}customer. We are sorry for your loss.{\i0}
+Dialogue: 0,0:19:21.92,0:19:23.88,Default,,0,0,0,,{\i1}To ease things at this difficult time,{\i0}
+Dialogue: 0,0:19:23.96,0:19:26.05,Default,,0,0,0,,{\i1}we can deliver the body{\i0}\N{\i1}of your dearly departed{\i0}
+Dialogue: 0,0:19:26.13,0:19:28.22,Default,,0,0,0,,{\i1}to your home or to a funeral home.{\i0}
+Dialogue: 0,0:19:28.30,0:19:29.47,Default,,0,0,0,,{\i1}Would you like to learn more?{\i0}
+Dialogue: 0,0:19:29.55,0:19:31.09,Default,,0,0,0,,[David] I got a choice?
+Dialogue: 0,0:19:31.18,0:19:33.77,Default,,0,0,0,,{\i1}Is our budget-friendly{\i0}\N{\i1}cremation service right for you?{\i0}
+Dialogue: 0,0:19:33.84,0:19:37.93,Default,,0,0,0,,{\i1}Waive those pesky delivery fees{\i0}\N{\i1}and bring your loved one home today.{\i0}
+Dialogue: 0,0:19:38.02,0:19:39.40,Default,,0,0,0,,[man sobbing]
+Dialogue: 0,0:19:40.56,0:19:43.94,Default,,0,0,0,,-[machine buzzes]\N-[melancholic music]
+Dialogue: 0,0:19:46.02,0:19:47.15,Default,,0,0,0,,[automated voice] {\i1}Don't walk.{\i0}
+Dialogue: 0,0:19:47.23,0:19:48.90,Default,,0,0,0,,-[principal] {\i1}Good day, Mrs. Martinez.{\i0}\N{\i1}-Don't walk.{\i0}
+Dialogue: 0,0:19:48.98,0:19:50.48,Default,,0,0,0,,-{\i1}We've received a quote for the repairs{\i0}\N-{\i1}Don't walk.{\i0}
+Dialogue: 0,0:19:50.57,0:19:52.11,Default,,0,0,0,,-{\i1}to our system infrastructure.{\i0}\N-{\i1}Don't walk.{\i0}
+Dialogue: 0,0:19:52.20,0:19:55.62,Default,,0,0,0,,{\i1}As agreed, I've sent you an e-mail{\i0}\N{\i1}with the payment details.{\i0}
+Dialogue: 0,0:19:55.70,0:19:57.45,Default,,0,0,0,,{\i1}Also, perhaps you've had time to think?{\i0}
+Dialogue: 0,0:19:57.53,0:19:58.74,Default,,0,0,0,,{\i1}Do let me know.{\i0}
+Dialogue: 0,0:19:58.83,0:20:00.83,Default,,0,0,0,,{\i1}Just say the word{\i0}\N{\i1}and we'll begin making arrangements{\i0}
+Dialogue: 0,0:20:00.91,0:20:03.29,Default,,0,0,0,,{\i1}for David's transfer{\i0}\N{\i1}to another institution.{\i0}
+Dialogue: 0,0:20:03.37,0:20:05.71,Default,,0,0,0,,[automated voice] {\i1}Please note.{\i0}\N{\i1}To maintain your utilities contract,{\i0}
+Dialogue: 0,0:20:05.79,0:20:08.46,Default,,0,0,0,,{\i1}you must pay a penalty of 500 euro-dollars{\i0}
+Dialogue: 0,0:20:08.55,0:20:12.35,Default,,0,0,0,,{\i1}in addition to any past{\i0}\N{\i1}due amounts and late fees.{\i0}
+Dialogue: 0,0:20:12.42,0:20:14.34,Default,,0,0,0,,{\i1}If you cannot pay by the deadline,{\i0}
+Dialogue: 0,0:20:14.43,0:20:17.93,Default,,0,0,0,,{\i1}your services will be terminated{\i0}\N{\i1}in the following order…{\i0}
+Dialogue: 0,0:20:18.01,0:20:20.68,Default,,0,0,0,,[female voice] {\i1}Trauma Team.{\i0}\N{\i1}Clear a path immediately.{\i0}
+Dialogue: 0,0:20:20.77,0:20:22.81,Default,,0,0,0,,-[female voice] {\i1}…medical…{\i0}\N-[man] {\i1}Ding-ding, Martinez!{\i0}
+Dialogue: 0,0:20:22.89,0:20:24.89,Default,,0,0,0,,{\i1}Me again. Time's up.{\i0}
+Dialogue: 0,0:20:24.98,0:20:27.19,Default,,0,0,0,,{\i1}Rent's long past due.{\i0}
+Dialogue: 0,0:20:27.27,0:20:29.86,Default,,0,0,0,,{\i1}Keep this shit up{\i0}\N{\i1}and I won't just change your lock,{\i0}
+Dialogue: 0,0:20:29.94,0:20:32.94,Default,,0,0,0,,{\i1}I'll throw your ass out{\i0}\N{\i1}on the street. You feel me?{\i0}
+Dialogue: 0,0:20:33.03,0:20:35.20,Default,,0,0,0,,♪ {\i1}City burn{\i0} ♪
+Dialogue: 0,0:20:35.28,0:20:40.37,Default,,0,0,0,,♪ {\i1}We're not planning to return{\i0} ♪
+Dialogue: 0,0:20:40.45,0:20:43.70,Default,,0,0,0,,♪ {\i1}Trying so hard to be free{\i0} ♪
+Dialogue: 0,0:20:44.50,0:20:49.21,Default,,0,0,0,,-[rumbling]\N-[straining]
+Dialogue: 0,0:20:49.29,0:20:52.75,Default,,0,0,0,,[David] The implant I showed you,\Nyou said you'd take it off me for 10K?
+Dialogue: 0,0:20:53.84,0:20:56.22,Default,,0,0,0,,Six now? Said ten yesterday, choom!
+Dialogue: 0,0:20:56.30,0:20:58.34,Default,,0,0,0,,Come on. That's just one fucking day.
+Dialogue: 0,0:20:58.43,0:21:00.60,Default,,0,0,0,,And we both know that it's worth way more!
+Dialogue: 0,0:21:00.68,0:21:02.85,Default,,0,0,0,,Hell yeah, I looked into it, and I--
+Dialogue: 0,0:21:05.44,0:21:08.53,Default,,0,0,0,,Oh, yeah? Well, fuck you too! Bitch.
+Dialogue: 0,0:21:08.61,0:21:10.03,Default,,0,0,0,,[huffing]
+Dialogue: 0,0:21:14.32,0:21:17.32,Default,,0,0,0,,{\i1}Katsuo here. I heard about your mom.{\i0}
+Dialogue: 0,0:21:17.41,0:21:21.08,Default,,0,0,0,,{\i1}I could offer my sympathies,{\i0}\N{\i1}but find it hard to sympathize.{\i0}
+Dialogue: 0,0:21:21.16,0:21:23.25,Default,,0,0,0,,{\i1}God only knows what she had to endure{\i0}
+Dialogue: 0,0:21:23.33,0:21:26.25,Default,,0,0,0,,{\i1}to send her delinquent son to an Academy{\i0}\N{\i1}he doesn't belong at.{\i0}
+Dialogue: 0,0:21:27.00,0:21:29.42,Default,,0,0,0,,{\i1}Her methods couldn't have been noble{\i0}
+Dialogue: 0,0:21:29.50,0:21:33.55,Default,,0,0,0,,{\i1}if she died in a car accident. So mundane.{\i0}
+Dialogue: 0,0:21:33.63,0:21:34.67,Default,,0,0,0,,{\i1}But you know?{\i0}
+Dialogue: 0,0:21:34.76,0:21:37.76,Default,,0,0,0,,{\i1}Karma. There's a lesson in this, David.{\i0}
+Dialogue: 0,0:21:37.84,0:21:39.01,Default,,0,0,0,,[panicked breathing]
+Dialogue: 0,0:21:39.09,0:21:41.93,Default,,0,0,0,,{\i1}Your mother tried to live{\i0}\N{\i1}beyond her means and died.{\i0}
+Dialogue: 0,0:21:42.68,0:21:44.02,Default,,0,0,0,,{\i1}Don't make the same mistake.{\i0}
+Dialogue: 0,0:21:44.10,0:21:45.14,Default,,0,0,0,,[panicked breathing]
+Dialogue: 0,0:21:53.23,0:21:54.11,Default,,0,0,0,,[erotic moaning]
+Dialogue: 0,0:21:54.19,0:21:57.36,Default,,0,0,0,,[man laughs wickedly]
+Dialogue: 0,0:21:57.45,0:22:00.49,Default,,0,0,0,,-[man gasps, grunts]\N-[door buzzes]
+Dialogue: 0,0:22:00.57,0:22:02.61,Default,,0,0,0,,Christ. The hell. Who is that?
+Dialogue: 0,0:22:03.29,0:22:05.63,Default,,0,0,0,,-[chuckles] David, hey.\N-[panting]
+Dialogue: 0,0:22:06.96,0:22:08.75,Default,,0,0,0,,That the big bad Sandy?
+Dialogue: 0,0:22:08.83,0:22:12.33,Default,,0,0,0,,Not a badge or fixer in town\Nwho's not looking for that beauty.
+Dialogue: 0,0:22:12.42,0:22:14.13,Default,,0,0,0,,I told you though… [sniffs]
+Dialogue: 0,0:22:14.21,0:22:18.05,Default,,0,0,0,,ain't gonna find anyone\Nthat's willing to take it off your hands.
+Dialogue: 0,0:22:18.13,0:22:20.63,Default,,0,0,0,,-[David] I'm not here to sell.\N-[grunts]
+Dialogue: 0,0:22:20.72,0:22:25.14,Default,,0,0,0,,I want this fused here.\N'Bout time I chrome the fuck up.
+Dialogue: 0,0:22:25.22,0:22:28.64,Default,,0,0,0,,[upbeat music]
+Dialogue: 0,0:22:34.52,0:22:37.77,Default,,0,0,0,,["This Fffire" playing]
+Dialogue: 0,0:22:44.33,0:22:50.17,Default,,0,0,0,,♪ {\i1}Eyes, burning a way through me{\i0} ♪
+Dialogue: 0,0:22:50.83,0:22:56.34,Default,,0,0,0,,♪ {\i1}Eyes, destroying so sweetly{\i0} ♪
+Dialogue: 0,0:22:57.26,0:23:02.89,Default,,0,0,0,,♪ {\i1}Now, there's a fire in me{\i0} ♪
+Dialogue: 0,0:23:02.97,0:23:09.44,Default,,0,0,0,,♪ {\i1}A fire that burns{\i0} ♪
+Dialogue: 0,0:23:37.00,0:23:39.67,Default,,0,0,0,,♪ {\i1}This fire is out of control{\i0} ♪
+Dialogue: 0,0:23:39.76,0:23:43.56,Default,,0,0,0,,♪ {\i1}I'll burn it, I'll burn it{\i0} ♪
+Dialogue: 0,0:23:53.02,0:23:57.44,Default,,0,0,0,,♪ {\i1}I'll burn it, I'll burn it{\i0} ♪
